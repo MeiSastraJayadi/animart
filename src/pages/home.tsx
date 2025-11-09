@@ -184,7 +184,7 @@ const Home = () => {
                                 <VStack textAlign="center">
                                     <EmptyState.Title>No Data</EmptyState.Title>
                                     <EmptyState.Description>
-                                    There is no anime based on your query
+                                    There is are anime based on your query
                                     </EmptyState.Description>
                                 </VStack>
                                 </EmptyState.Content>
